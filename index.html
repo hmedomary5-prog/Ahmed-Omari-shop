@@ -1,0 +1,224 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجري الإلكتروني - منتجات مميزة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1><i class="fas fa-store"></i> متجري</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#products"><i class="fas fa-box"></i> المنتجات</a></li>
+                <li><a href="#about"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                <li><a href="#contact"><i class="fas fa-phone"></i> اتصل بنا</a></li>
+                <li class="cart-icon">
+                    <a href="#cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- قسم الهيرو -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>أفضل المنتجات بأفضل الأسعار</h2>
+            <p>تسوق الآن واحصل على خصم 20% على أول طلبية</p>
+            <a href="#products" class="btn">تسوق الآن</a>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات -->
+    <section id="products" class="products">
+        <h2 class="section-title">منتجاتنا المميزة</h2>
+        <div class="products-grid">
+            <!-- المنتج 1 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/4CAF50/FFFFFF?text=منتج+1" alt="منتج 1">
+                <h3>منتج مميز 1</h3>
+                <p>وصف مختصر للمنتج الأول مع ميزاته الرائعة</p>
+                <div class="product-price">$99.99</div>
+                <button class="add-to-cart" data-id="1" data-name="منتج مميز 1" data-price="99.99">
+                    <i class="fas fa-cart-plus"></i> أضف إلى السلة
+                </button>
+            </div>
+
+            <!-- المنتج 2 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/2196F3/FFFFFF?text=منتج+2" alt="منتج 2">
+                <h3>منتج مميز 2</h3>
+                <p>وصف مختصر للمنتج الثاني مع ميزاته الرائعة</p>
+                <div class="product-price">$149.99</div>
+                <button class="add-to-cart" data-id="2" data-name="منتج مميز 2" data-price="149.99">
+                    <i class="fas fa-cart-plus"></i> أضف إلى السلة
+                </button>
+            </div>
+
+            <!-- المنتج 3 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/FF9800/FFFFFF?text=منتج+3" alt="منتج 3">
+                <h3>منتج مميز 3</h3>
+                <p>وصف مختصر للمنتج الثالث مع ميزاته الرائعة</p>
+                <div class="product-price">$79.99</div>
+                <button class="add-to-cart" data-id="3" data-name="منتج مميز 3" data-price="79.99">
+                    <i class="fas fa-cart-plus"></i> أضف إلى السلة
+                </button>
+            </div>
+
+            <!-- المنتج 4 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/9C27B0/FFFFFF?text=منتج+4" alt="منتج 4">
+                <h3>منتج مميز 4</h3>
+                <p>وصف مختصر للمنتج الرابع مع ميزاته الرائعة</p>
+                <div class="product-price">$199.99</div>
+                <button class="add-to-cart" data-id="4" data-name="منتج مميز 4" data-price="199.99">
+                    <i class="fas fa-cart-plus"></i> أضف إلى السلة
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم من نحن -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">من نحن</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>متجري الإلكتروني</h3>
+                    <p>نحن متجر إلكتروني نقدم أفضل المنتجات بأفضل الأسعار. نسعى دائمًا لتقديم تجربة تسوق فريدة ومميزة لعملائنا الكرام.</p>
+                    <p>نضمن لكم جودة المنتجات وسرعة التوصيل وخدمة عملاء ممتازة على مدار الساعة.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check-circle"></i> منتجات أصلية 100%</li>
+                        <li><i class="fas fa-check-circle"></i> شحن سريع مجاني</li>
+                        <li><i class="fas fa-check-circle"></i> دعم فني 24/7</li>
+                        <li><i class="fas fa-check-circle"></i> ضمان إرجاع 30 يوم</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/400x300/607D8B/FFFFFF?text=عن+المتجر" alt="عن المتجر">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم اتصل بنا -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">اتصل بنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>معلومات التواصل</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>العنوان</h4>
+                            <p>المدينة، شارع المتاجر، مبنى رقم 123</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>الهاتف</h4>
+                            <p>+966 55 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>info@mystore.com</p>
+                        </div>
+                    </div>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>أرسل لنا رسالة</h3>
+                    <form id="messageForm">
+                        <input type="text" placeholder="اسمك الكريم" required>
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <input type="tel" placeholder="رقم هاتفك">
+                        <textarea placeholder="رسالتك..." rows="5" required></textarea>
+                        <button type="submit" class="btn">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- عربة التسوق -->
+    <div id="cart" class="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> سلة التسوق</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- تظهر المنتجات هنا -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>المجموع: $<span id="total-price">0.00</span></strong>
+            </div>
+            <button class="btn checkout-btn">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>متجري الإلكتروني</h3>
+                    <p>أفضل وجهة للتسوق الإلكتروني</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#products">المنتجات</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>طرق الدفع</h4>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-cc-apple-pay"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2024 متجري الإلكتروني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة التأكيد -->
+    <div id="notification" class="notification">
+        <span id="notification-text"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
